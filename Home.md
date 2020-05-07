@@ -1,19 +1,8 @@
 ![PL/Java](https://raw.github.com/tada/pljava/gh-pages/images/pljava_logo.jpg)
 
-## 2017/06 Breaking news: workaround crash with Stack Guard-hardened kernels
+## 2020/05 Breaking news: New `pljava-dev` mailing list address
 
-As of late June 2017, Linux kernel vendors are shipping updates that harden
-the kernel against certain so-called stack-smash attacks. The hardened
-kernels change the mapping of memory just below the stack, and cause Java
-to crash with a `SIGBUS` error (as reported elsewhere, not only in PL/Java).
-If you experience this, add `-Xss2M` (or larger than 2M, if a larger stack
-size is needed by your application) to `pljava.vmoptions`.
-
-For more information, see [PL/Java issue #129][i129] and (for Red Hat
-subscribers) [this Red Hat solutions document][rhsol].
-
-[i129]: https://github.com/tada/pljava/issues/129
-[rhsol]: https://access.redhat.com/solutions/3091371
+Hosting arrangements for the `pljava-dev` mailing list have changed. The address is now `pljava-dev@lists.postgresql.org`, the archives can be viewed at https://www.postgresql.org/list/pljava-dev/ and subscriptions and preferences managed at https://lists.postgresql.org/ as with other PostgreSQL community lists. Historical archive content will appear at the new archive location in the near future.
 
 # Welcome to PL/Java
 
