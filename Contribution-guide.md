@@ -6,7 +6,7 @@ PL/Java is an open source project and contributions are vital for its success. I
 * Take a look at the [Git Best Practices](http://sethrobertson.github.com/GitBestPractices/) document.
 
 ## Let people know what you're planning
-You should let the community know what you're planning to do by discussing it on the [PL/Java Mailing List](http://lists.pgfoundry.org/mailman/listinfo/pljava-dev). In many cases it might also be a good idea to first [create an issue](/tada/pljava/issues) where the details of what needs to be done can be discussed (the actual pull-request is an issue in itself so in case you already have something, that issue is probably sufficient).
+You should let the community know what you're planning to do by discussing it on the [PL/Java Mailing List](https://www.postgresql.org/list/pljava-dev/). In many cases it might also be a good idea to first [create an issue](/tada/pljava/issues) where the details of what needs to be done can be discussed (the actual pull-request is an issue in itself so in case you already have something, that issue is probably sufficient).
 
 ## Making Changes
 * Create a local clone of your fork.

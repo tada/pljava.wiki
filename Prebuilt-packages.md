@@ -7,8 +7,8 @@ only a few minutes to build with Apache Maven as described in the
 [build instructions][bld].
 
 [opljr]: https://github.com/tada/pljava/releases
-[bld]: http://tada.github.io/pljava/build/build.html
-[pljdv]: http://lists.pgfoundry.org/mailman/listinfo/pljava-dev
+[bld]: https://tada.github.io/pljava/build/build.html
+[pljdv]: https://www.postgresql.org/list/pljava-dev/
 
 This wiki page will be updated to list known prebuilt PL/Java packages
 and the platforms they are built for. As with any prebuilt distribution,

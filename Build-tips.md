@@ -14,12 +14,11 @@ section for any that apply to the platform where you are building.
 Also be sure to review the "troubleshooting the build" section at the end
 of the [build instructions page][bld].
 
-If you review [the mailing list archive][pljdva] and the
+If you review [the mailing list archive][pljdv] and the
 [issues list][issues], you may find a report of a situation like your own.
 (On the issues list, it is possible someone reported an issue, a solution
 was found, and the issue was closed, so look at recent closed issues too.)
 
-[pljdva]: http://lists.pgfoundry.org/pipermail/pljava-dev/
 [issues]: https://github.com/tada/pljava/issues
 
 ## Failure shown for `pljava-so`
@@ -54,4 +53,4 @@ that option works on your platform.
 Please describe the issue you are facing on
 [the mailing list][pljdv].
 
-[pljdv]: http://lists.pgfoundry.org/mailman/listinfo/pljava-dev
+[pljdv]: https://www.postgresql.org/list/pljava-dev/

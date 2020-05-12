@@ -7,7 +7,7 @@ Hosting arrangements for the `pljava-dev` mailing list have changed. The address
 # Welcome to PL/Java
 
 If you have comments or ideas regarding this wiki, please convey them on the
-[Mailing List](http://lists.pgfoundry.org/mailman/listinfo/pljava-dev).
+[Mailing List](https://www.postgresql.org/list/pljava-dev/).
 A great deal of information can also be found at
 the [project information site][phs].
 
@@ -74,13 +74,13 @@ chiefly historical interest.
 
 [Source downloads][srcrel]  
 [[Prebuilt packages]]  
-[No longer supported downloads](http://pgfoundry.org/frs/?group_id=1000038)  
-[Mailing List](http://lists.pgfoundry.org/mailman/listinfo/pljava-dev)  
+[No longer supported downloads](https://web.archive.org/web/20161105202944/http://pgfoundry.org/frs/?group_id=1000038)  
+[Mailing List](https://www.postgresql.org/list/pljava-dev/)  
 Questions tagged `pljava` [on Stack Overflow][soq] (Atom [feed][sof])  
 Feed for [changes to this wiki itself](/tada/pljava/wiki.atom)  
 [Bug Tracking](/tada/pljava/issues)  
-[Older bug tracker at PgFoundry](http://pgfoundry.org/tracker/?group_id=1000038)  
-[Even older bug tracker at GBorg](http://web.archive.org/web/20071104170322/http://gborg.postgresql.org:80/project/pljava/bugs/buglist.php)  
+[Older bug tracker at PgFoundry](https://web.archive.org/web/20180216005532/http://pgfoundry.org/tracker/?group_id=1000038)  
+[Even older bug tracker at GBorg](https://web.archive.org/web/20071104170322/http://gborg.postgresql.org:80/project/pljava/bugs/buglist.php)  
 
 [bpj]: https://tada.github.io/pljava/build/build.html
 [srcrel]: /tada/pljava/releases
