@@ -60,7 +60,7 @@ SQLActions[] = {
       RETURNS timestamp
       AS 'org.postgresql.pljava.example.Parameters.getTimestamp'
       LANGUAGE java;
-      END INSTALL",
+  END INSTALL",
   "BEGIN REMOVE
     DROP FUNCTION javatest.java_getTimestamp();
   END REMOVE"
