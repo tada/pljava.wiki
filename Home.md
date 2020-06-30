@@ -2,7 +2,12 @@
 
 ## 2020/05 Breaking news: New `pljava-dev` mailing list address
 
-Hosting arrangements for the `pljava-dev` mailing list have changed. The address is now `pljava-dev@lists.postgresql.org`, the archives can be viewed at https://www.postgresql.org/list/pljava-dev/ and subscriptions and preferences managed at https://lists.postgresql.org/ as with other PostgreSQL community lists. Historical archive content will appear at the new archive location in the near future.
+Hosting arrangements for the `pljava-dev` mailing list have changed.
+The address is now `pljava-dev@lists.postgresql.org`, the archives can be
+viewed at https://www.postgresql.org/list/pljava-dev/ and subscriptions
+and preferences managed at https://lists.postgresql.org/ as with
+other PostgreSQL community lists. Historical archive content has been
+migrated (except for the spam).
 
 # Welcome to PL/Java
 
