@@ -1,14 +1,5 @@
 ![PL/Java](https://raw.github.com/tada/pljava/gh-pages/images/pljava_logo.jpg)
 
-## 2020/05 Breaking news: New `pljava-dev` mailing list address
-
-Hosting arrangements for the `pljava-dev` mailing list have changed.
-The address is now `pljava-dev@lists.postgresql.org`, the archives can be
-viewed at https://www.postgresql.org/list/pljava-dev/ and subscriptions
-and preferences managed at https://lists.postgresql.org/ as with
-other PostgreSQL community lists. Historical archive content has been
-migrated (except for the spam).
-
 # Welcome to PL/Java
 
 If you have comments or ideas regarding this wiki, please convey them on the
@@ -17,6 +8,27 @@ A great deal of information can also be found at
 the [project information site][phs].
 
 [phs]: https://tada.github.io/pljava/
+
+<table>
+ <tr><td></td><th scope='col' colspan='2'>Releases quick guide</th></tr>
+ <tr><td></td><th scope='col'>1.6 series</th><th scope='row'>1.5 series</th></tr>
+ <tr><th scope='row'>Description</th>
+  <td>
+   Current recommended; for PostgreSQL 9.5 and later, Java 9 and later.
+   Upgrades from the 1.5 series should be planned upgrades; please review
+   the <a href='http://tada.github.io/pljava/releasenotes.html'>release notes</a>
+   1.6.0 to current.
+  </td>
+  <td>
+   Legacy support, for PostgreSQL back to 8.2, Java back to 6.
+   Will not build with Java 15 or later. Can be used with 15 or later if
+   built with an earlier JDK.
+  </td>
+ </tr>
+ <tr><th scope='row'>Latest</th>
+  <td><a href='https://github.com/tada/pljava/releases/tag/V1_6_2'>1.6.2</a></td>
+  <td><a href='https://github.com/tada/pljava/releases/tag/V1_5_7'>1.5.7</a></td></tr>
+</table>
 
 ## Overview
 
