@@ -35,6 +35,14 @@ PL/Java 1.5.2 packages available for PostgreSQL 11 back to 9.3 for Debian unstab
 
 ### Docker images
 
+**Adrian Escutia Soto** has prepared an [image][escutiaimg] of 64-bit PostgreSQL 11 on Debian with Java 11 and PL/Java 1.6.2 for use with [Docker][].
+
+    {1.6.2,"11.11 (Debian 11.11-1.pgdg90+1)",11.0.6,Linux,amd64}
+
+[escutiaimg]: https://adrianescutia.github.io/adrianes/docs/postgres/enable-pljava-in-a-postgres-database
+
+*added 21 February 2021* 
+
 **Martin Bednar** has prepared [images][dockimg] of 64-bit PostgreSQL (9.5
 and 9.4) with PL/Java 1.5.0 and Oracle Java 8 for use with [Docker][].
 
