@@ -26,9 +26,9 @@ please see [[JEP 411]].__
 
 ## Execution of the deployment descriptor
 
-The [install_jar](SQL Functions#wiki-install_jar),
-[replace-jar](SQL Functions#wiki-replace_jar), and
-[remove_jar](SQL Functions#wiki-remove_jar)
+The [install_jar](SQL-functions#install_jar),
+[replace-jar](SQL-functions#replace_jar), and
+[remove_jar](SQL-functions#remove_jar)
 utility functions optionally execute commands found in a
 [[SQL deployment descriptor]]. Such commands are executed with the
 permissions of the caller. In
