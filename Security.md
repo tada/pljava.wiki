@@ -38,7 +38,7 @@ deployment descriptor commands.
 
 ## Classpath manipulation
 
-The utility function [set_classpath](SQL Functions#wiki-set_classpath) requires
+The utility function [set_classpath](SQL-functions#set_classpath) requires
 that the caller of the function has been granted _CREATE_ permission on the
 affected schema, unless it is the `public` schema, in which case the caller
 must be a superuser.
