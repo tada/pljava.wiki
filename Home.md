@@ -30,6 +30,10 @@ the [project information site][phs].
   <td><a href='https://github.com/tada/pljava/releases/tag/V1_5_7'>1.5.7</a></td></tr>
 </table>
 
+## Important news
+
+For __implications of running on Java 17 and later__, please see [[JEP 411]].
+
 ## Overview
 
 PL/Java is a free add-on module that brings Java™ Stored Procedures, Triggers,
@@ -58,7 +62,8 @@ January 2005. The project is released under the [[PLJava License]] license.
 * Two language handlers, `javau` (functions not restricted in behavior,
     only superusers can create them) and `java` (functions run under a
     security manager blocking filesystem access, users who can create them
-    configurable with `GRANT`/`REVOKE`)
+    configurable with `GRANT`/`REVOKE`). __For implications of running on
+    Java 17 and later, please see [[JEP 411]]__.
 * Transaction and Savepoint listeners enabling code execution when a
     transaction or savepoint is commited or rolled back.
 

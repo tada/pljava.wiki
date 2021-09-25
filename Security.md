@@ -10,11 +10,19 @@ PL/Java can declare two language entries in SQL: `java` and `javau`.
 Following the conventions of other PostgreSQL PLs, the 'untrusted' language
 (`javau`) places no restrictions on what the Java code can do, while the
 'trusted' language (`java`) installs a security manager that restricts access
-to the filesystem.
+to the filesystem. In PL/Java 1.5.x, a legacy version, those policies are
+fixed.
+
+In PL/Java 1.6.x, the policies for both `java` and `javau` are configurable,
+and additional language "aliases" can be created and given policies of their
+own, as described [in the docs][perms].
 
 `GRANT/REVOKE USAGE ON LANGUAGE java` can be used to regulate which users
 are able to create functions in the `java` language. For the `javau` language,
 regardless of permissions, only superusers can create functions.
+
+__Important: for implications of running on Java 17 and later,
+please see [[JEP 411]].__
 
 ## Execution of the deployment descriptor
 
@@ -34,3 +42,5 @@ The utility function [set_classpath](SQL Functions#wiki-set_classpath) requires
 that the caller of the function has been granted _CREATE_ permission on the
 affected schema, unless it is the `public` schema, in which case the caller
 must be a superuser.
+
+[perms]: https://tada.github.io/pljava/use/policy.html
