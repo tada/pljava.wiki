@@ -26,7 +26,7 @@ the [project information site][phs].
   </td>
  </tr>
  <tr><th scope='row'>Latest</th>
-  <td><a href='https://github.com/tada/pljava/releases/tag/V1_6_3'>1.6.3</a></td>
+  <td><a href='https://github.com/tada/pljava/releases/tag/V1_6_4'>1.6.4</a></td>
   <td><a href='https://github.com/tada/pljava/releases/tag/V1_5_8'>1.5.8</a></td></tr>
 </table>
 
