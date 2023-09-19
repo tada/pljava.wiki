@@ -35,6 +35,14 @@ PL/Java 1.5.2 packages available for PostgreSQL 11 back to 9.3 for Debian unstab
 
 ### Docker images
 
+**Bear Giles** reports offering the following images on `hub.docker.com`:
+
+* [beargiles/postgres-pgxnclient](https://hub.docker.com/beargiles/postgres-pgxnclient): PostgreSQL image with only pgxn-client installed. This can be used as the base for other extensions.
+* [beargiles/postgres-pljava](https://hub.docker.com/beargiles/postgres-pljava): Same as above but with PL/Java installed. It includes the default Java 11 JRE.
+* [beargiles/postgres-pljava-dev](https://hub.docker.com/beargiles/postgres-pljava-dev): Same as above but with everything required to built the extension. Note: this uses Java 17 JDK, not the Java 11 JDK.
+
+*From information 9 August 2023*
+
 **Adrian Escutia Soto** has prepared an [image][escutiaimg] of 64-bit PostgreSQL 11 on Debian with Java 11 and PL/Java 1.6.2 for use with [Docker][].
 
     {1.6.2,"11.11 (Debian 11.11-1.pgdg90+1)",11.0.6,Linux,amd64}
