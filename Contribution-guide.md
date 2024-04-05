@@ -19,8 +19,9 @@ _git checkout master && git pull && git checkout -b bug/master/my_contribution_
 * If your commit fixes an issue, close it with your commit message (by appending, e.g., fixes #1234, to the summary).
 
 ## Submitting Changes
+* Be sure to test your changes! Test more than just the build, where appropriate; for example, test the documentation build (`mvn site site:stage`) if you have edited documentation files, `javadoc` comments, the version of `maven-site-plugin`, etc.
 * Push your changes to a topic branch in your fork of the repository.
-* Submit a pull request to the tada/pljava repository.
+* Submit a pull request to the `tada/pljava` repository.
 
 <a id="commit-message-format"></a>
 ## Commit Message Format
