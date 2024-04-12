@@ -21,6 +21,53 @@ was found, and the issue was closed, so look at recent closed issues too.)
 
 [issues]: https://github.com/tada/pljava/issues
 
+## Failure shown for `pljava-api`
+
+### `Fatal error compiling` caused by `invalid flag: --release`
+
+By itself, `Fatal error compiling` isn't very helpful. Use Maven's `-e`
+option to get full exception stack traces.
+
+```
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal ...:compile (default-compile) on project pljava-api: Fatal error compiling
+...
+Caused by: org.apache.maven.plugin.MojoExecutionException: Fatal error compiling
+...
+Caused by: org.codehaus.plexus.compiler.CompilerException: invalid flag: --release
+...
+Caused by: java.lang.IllegalArgumentException: invalid flag: --release
+    at com.sun.tools.javac.api.JavacTool.processOptions
+    ...
+    at org.codehaus.plexus.compiler.javac.JavaxToolsCompiler.compileInProcess
+```
+
+If you see a stack trace like this building the PL/Java 1.6 series or later,
+you simply have Maven running on a Java version that is too old. PL/Java 1.6.x
+requires Java 9 or later.
+
+It can be possible to have the environment set up so that simple command
+
+```sh
+javac --version
+```
+
+at the shell will find the `javac` that you want on the `PATH` and report
+that version, but the `mvn` command finds a different installed Java version
+and uses it to run Maven. Because Maven does Java compilation in-process,
+the PL/Java code ends up being compiled by whatever Java version is running
+Maven itself. If that version is not at least Java 9, this error results.
+The command
+
+```sh
+mvn --version
+```
+
+is useful because it does not show only the version of Maven, but also the
+version of Java that Maven has found to run with.
+
+The `JAVA_HOME` variable can be set in the environment to ensure Maven
+runs on the needed version of Java.
+
 ## Failure shown for `pljava-so`
 
 ### Missing `-devel` prerequisite packages
