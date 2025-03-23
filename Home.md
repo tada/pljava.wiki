@@ -21,18 +21,18 @@ the [project information site][phs].
   </td>
   <td>
    Legacy support, for PostgreSQL back to 8.2, Java back to 6.
-   Will not build with Java 15 or later. Can be used with 15 or later if
+   Will not build with Java 15 or later. Can be used with 15 through 23 if
    built with an earlier JDK.
   </td>
  </tr>
  <tr><th scope='row'>Latest</th>
-  <td><a href='https://github.com/tada/pljava/releases/tag/V1_6_8'>1.6.8</a></td>
+  <td><a href='https://github.com/tada/pljava/releases/tag/V1_6_9'>1.6.9</a></td>
   <td><a href='https://github.com/tada/pljava/releases/tag/V1_5_8'>1.5.8</a></td></tr>
 </table>
 
 ## Important news
 
-For __implications of running on Java 17 and later__, please see [[JEP 411]].
+For __implications of running on Java 24 and later__, please see [[JEP 411]].
 
 ## Overview
 
@@ -63,7 +63,7 @@ January 2005. The project is released under the [[PLJava License]] license.
     only superusers can create them) and `java` (functions run under a
     security manager blocking filesystem access, users who can create them
     configurable with `GRANT`/`REVOKE`). __For implications of running on
-    Java 17 and later, please see [[JEP 411]]__.
+    Java 24 and later, please see [[JEP 411]]__.
 * Transaction and Savepoint listeners enabling code execution when a
     transaction or savepoint is commited or rolled back.
 
