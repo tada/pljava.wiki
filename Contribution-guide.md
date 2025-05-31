@@ -26,6 +26,12 @@ You should let the community know what you're planning to do by discussing it on
     git checkout master && git pull && git checkout -b bug/master/my_contribution
     ```
 * Don't work directly on the _master_ branch, or any other core branch. Your pull request will be rejected unless it is on a topic branch.
+* As to source code formatting and other coding conventions, please look at the
+    upstream [PostgreSQL Coding Conventions]. PL/Java generally follows those,
+    only without using the automated `pgindent` tool, so if there is a place
+    in your code that some slight departure from those rules could make much
+    easier to read, then you may do the more-readable thing and not worry about
+    something like `pgindent` messing it up.
 * Keep your commits distinct. Each commit should accomplish one clear step in
     the development of your contribution, and include whatever changes to
     whatever files were needed for that step ... and then the next clear step
@@ -35,7 +41,15 @@ You should let the community know what you're planning to do by discussing it on
 * If your commit fixes an issue, close it with your commit message (by appending, e.g., fixes #1234, to the summary).
 
 ## Submitting Changes
-* Be sure to test your changes! Test more than just the build, where appropriate; for example, test the documentation build (`mvn site site:stage`) if you have edited documentation files, `javadoc` comments, the version of `maven-site-plugin`, etc.
+* Be sure to test your changes! Test more than just the build,
+    where appropriate; for example, test the documentation build
+    (`mvn site site:stage`) if you have edited documentation files,
+    `javadoc` comments, the version of `maven-site-plugin`, etc.
+* Keep in mind the range of PostgreSQL and Java versions that should be
+    supported by the branch of PL/Java you are working on. The `REL1_6_STABLE`
+    branch, for example, documents support for PostgreSQL back to 9.5
+    and Java back to 9. Be careful not to introduce hard dependencies on newer
+    versions. Test on older supported versions if you can.
 * Push your changes to a topic branch in your fork of the repository.
 * Submit a pull request to the `tada/pljava` repository.
 
@@ -161,3 +175,4 @@ The issue number is optional and should only be included when the commit really 
 
 [PR 399]: https://github.com/tada/pljava/pull/399
 [`feature/REL1_7_STABLE/model`]: https://github.com/tada/pljava/tree/feature/REL1_7_STABLE/model
+[PostgreSQL Coding Conventions]: https://www.postgresql.org/docs/current/source.html
